@@ -1,5 +1,5 @@
 ## Notes
-* The author typically uses UNIX-styled filepaths when specifying paths, but GSC script must specifically use Windows-style paths when referencing external scripts.
+* The author typically uses UNIX-styled filepaths when specifying paths, but in GSC files you must specifically use Windows-style paths when referencing external scripts.
 * The author typically uses a more C-like structure for their scripts - feel free to reformat any code as needed; your editor may have the ability to do this automatically
 * Any references to the mod you will be creating will be called `ModName`, and any maps referenced will be called either `Rust` or, for the game file, `mp_rust`. Feel free to experiment with other maps you know / find the game file of, and make sure to name your mod something descriptive, but short. 
 
@@ -64,7 +64,7 @@ onPlayerSpawn() {
 ```
 
 ## Why _playercards.gsc?
-For a mod to load, it must replace a file that already exists in the game. This is so that you can load your own scripts by adding lines to this original file. The specific use of `_playercards.gsc` is that the original source code is very short, so it's quite easy to manage.
+For a mod to load, it must replace a file that already exists in the game. This is so that you can load your own scripts by adding lines to this original file. The specific use of `_playercards.gsc` is that the original source code is very short, so it's quite easy to manage. The equivalent to this in CoD4 would be `_persistence.gsc`
 
 ## Original _playercards.gsc
 This is the clean source code that represents the original file - feel free to use this as a base
@@ -91,3 +91,5 @@ onPlayerConnect() {
 	}
 }
 ```
+
+If you want to view the original scripts, there is an archive [on Github](https://github.com/shit-ware/IW4). The most relevant files will be in the `maps/mp` folder and below. If you do look into the other folders, there may be built-in functions that do not exist in Multiplayer, as they were only intended to be used in Singleplayer and/or Spec-Ops.
