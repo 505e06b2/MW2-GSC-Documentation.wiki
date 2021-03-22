@@ -50,8 +50,7 @@ onPlayerConnect() {
 onPlayerSpawn() {
 	self endon("disconnect"); //forcefully stop this function if the player disconnects
 	while(true) {
-		self waittill("spawned"); //halt until the player has spawned - on initial spawn, it seems to happen after you select a team
-
+		self waittill("spawned_player"); //halt until the player has spawned
 		for(i = 10; i > 0; i--) {
 			wait 1; //wait for N seconds - 0.5 would be half a second
 			self iPrintLnBold(i); //put text in the center of the screen
