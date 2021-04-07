@@ -17,6 +17,14 @@ random_value = random(elements);
 Include: `common_scripts\utility.gsc`  
 <hr>
 
+### cointoss()
+Return a random boolean (50/50)
+```JS
+random_value = cointoss(); //true or false
+```
+Include: `common_scripts\utility.gsc`  
+<hr>
+
 ### randomInt( \<max\> )
 Return a random integer between 0 and \<max\>-1
 ```JS
