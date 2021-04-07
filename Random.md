@@ -37,3 +37,17 @@ Return a random integer between \<min\> and \<max\>-1
 ```JS
 random_value = randomInt(2, 5); //possible contents: 2, 3, 4
 ```
+<hr>
+
+### randomFloat( \<max\> )
+Return a random float in the range: 0 <= x < max
+```JS
+random_value = randomFloat(1); //could equal any number >= 0 and < 1
+```
+<hr>
+
+### randomFloatRange( \<min\>, \<max\> )
+Return a random float in the range: min <= x < max
+```JS
+random_value = randomFloatRange(1, 2); //could equal any number >= 1 and < 2
+```
