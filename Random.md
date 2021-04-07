@@ -3,6 +3,7 @@ Useful links:
 * https://wiki.zeroy.com/index.php?title=Call_of_Duty_4:_Scripting_Reference_-_Math
 * https://github.com/shit-ware/IW4/blob/master/common_scripts/utility.gsc
 * https://github.com/Flo122/Mw2/blob/master/AwesomeMod/Cleane%20Mod-Files/common_scripts/utility.gsc
+<hr>
 
 ### random( \<array\> )
 Return a random value from an array  
