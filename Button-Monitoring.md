@@ -50,7 +50,6 @@ onPlayerConnect() {
 	}
 }
 
-//self is "player", since it was given the context when started up
 onPlayerSpawn() {
 	self endon("disconnect");
 
@@ -61,7 +60,7 @@ onPlayerSpawn() {
 }
 
 _think() {
-	self endon("disconnect"); //forcefully stop this function if the player disconnects
+	self endon("disconnect");
 	self endon("death");
 
 	while(true) {
