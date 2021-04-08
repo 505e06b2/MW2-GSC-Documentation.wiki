@@ -9,8 +9,10 @@ Useful links:
 ### buildWeaponName( \<weapon_base_name\>, \<attachment_1\>, \<attachment_2\> )
 Return the weapon with attachments as a string ending in `_mp`
 ```JS
-weapon_to_give = buildWeaponName("scar", "reflex", "gl");
-player giveWeapon(weapon_to_give);
+invalid_attachments = buildWeaponName("scar", "reflex", "eotech"); //will be invalid since they use the same slot - no attachments will be added when given
+one_attachments = buildWeaponName("m4", "reflex", "none"); //will only have red-dot
+two_attachments = buildWeaponName("famas", "reflex", "gl"); //red-dot and grenade launcher
+player giveWeapon(two_attachments); //given the famas + red dot + grenade launcher
 ```
 Include: `maps/mp/gametypes/_class`
 <hr>
