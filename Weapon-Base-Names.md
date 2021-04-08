@@ -1,3 +1,5 @@
+These can be used with `buildWeaponName` to create the weapon with attachments - see [Weapons & Perks](Weapons-&-Perks)
+
 ## Primary
 ### Assault Rifles
 * `m4`
