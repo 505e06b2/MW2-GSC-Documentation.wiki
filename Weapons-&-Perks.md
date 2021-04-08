@@ -15,7 +15,17 @@ two_attachments = buildWeaponName("famas", "reflex", "gl"); //red-dot and grenad
 no_attachments = "fn2000_mp"; //just put _mp after the base name to get the full name
 player giveWeapon(two_attachments); //given the famas + red-dot + grenade launcher
 ```
-Include: `maps/mp/gametypes/_class`
+Include: `maps\mp\gametypes\_class`
+<hr>
+
+### player givePerk( \<perk_or_equipment_name\> )
+Give the player the specified perk or equipment - giving certain equipment after spawning may not always work
+```JS
+//self givePerk("specialty_fastreload"); //including the related file may cause namespace conflicts - in the original source, the methods below seem preferred
+self maps\mp\perks\_perks::givePerk("throwingknife_mp"); //throwing knife
+self maps\mp\perks\_perks::givePerk("specialty_fastreload"); //sleight of hand
+```
+Include: `maps\mp\perks\_perks`
 <hr>
 
 ### player giveWeapon( \<weapon_name\> )
