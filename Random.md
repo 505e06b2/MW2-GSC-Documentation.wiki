@@ -26,6 +26,22 @@ random_value = cointoss(); //true or false
 Include: `common_scripts\utility.gsc`  
 <hr>
 
+### randomVector( \<num\> )
+Return a random vector centered on \<num\>
+```JS
+direction = randomVector(1);
+```
+Include: `common_scripts\utility.gsc`  
+<hr>
+
+### randomVectorRange( \<num_min\>, \<num_max\> )
+Return a random vector centered between \<num_min\> and \<num_max\>
+```JS
+direction = randomVectorRange(5, 10)
+```
+Include: `common_scripts\utility.gsc`  
+<hr>
+
 ### randomInt( \<max\> )
 Return a random integer between 0 and \<max\>-1
 ```JS
