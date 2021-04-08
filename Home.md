@@ -5,3 +5,8 @@
 ## API Reference
 * [Button Monitoring](Button-Monitoring)
 * [Preprocessor](Preprocessor)
+
+## Tables
+* [Weapon Base Names](Weapon-Base-Names)
+* [Perk Names](Perk-Names)
+* [Equipment & Special Grenade Names](Equipment-&-Special-Grenade-Names)
