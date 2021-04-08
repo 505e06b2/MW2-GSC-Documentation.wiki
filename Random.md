@@ -1,4 +1,3 @@
-# API Reference
 Useful links: 
 * https://wiki.zeroy.com/index.php?title=Call_of_Duty_4:_Scripting_Reference_-_Math
 * https://github.com/shit-ware/IW4/blob/master/common_scripts/utility.gsc
