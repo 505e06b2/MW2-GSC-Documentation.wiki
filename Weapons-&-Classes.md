@@ -1,1 +1,0 @@
-If you see this, [create an issue](https://github.com/505e06b2/MW2-GSC-Documentation/issues)
