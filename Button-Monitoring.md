@@ -35,12 +35,12 @@ _think() {
 ```
 <hr>
 
-### player attackButtonPressed()
-### player adsButtonPressed()
-### player useButtonPressed()
-### player meleeButtonPressed()
-### player fragButtonPressed()
-### player secondaryOffHandButtonPressed()
+### player attackButtonPressed( )
+### player adsButtonPressed( )
+### player useButtonPressed( )
+### player meleeButtonPressed( )
+### player fragButtonPressed( )
+### player secondaryOffHandButtonPressed( )
 Returns a boolean that's true if the button is pressed - a rather limiting choice, but can still be occasionally useful
 ```JS
 onPlayerConnect() {
