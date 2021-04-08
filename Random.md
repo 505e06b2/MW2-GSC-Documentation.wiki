@@ -14,7 +14,7 @@ elements[elements.size] = "c";
 
 random_value = random(elements); //a, b, or c
 ```
-Include: `common_scripts\utility.gsc`  
+Include: `common_scripts\utility`  
 <hr>
 
 ### cointoss()
