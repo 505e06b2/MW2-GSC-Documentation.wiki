@@ -10,7 +10,7 @@ onPlayerConnect() {
 	while(true) {
 		level waittill("connected", player);
 		player notifyOnPlayerCommand("menu_open", "+actionslot 1"); //N / D-pad Up
-		player notifyOnPlayerCommand("menu_up", "+actionslot 1"); //N / D-pad Up - these 2 won't interfere, but can make things easier
+		player notifyOnPlayerCommand("menu_up", "+actionslot 1"); //N / D-pad Up - these 2 won't interfere, and can make things easier
 		player thread onPlayerSpawned();
 	}
 }
