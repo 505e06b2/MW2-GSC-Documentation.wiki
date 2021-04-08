@@ -12,7 +12,7 @@ elements[elements.size] = "a";
 elements[elements.size] = "b";
 elements[elements.size] = "c";
 
-random_value = random(elements);
+random_value = random(elements); //a, b, or c
 ```
 Include: `common_scripts\utility.gsc`  
 <hr>
