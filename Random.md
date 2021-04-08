@@ -17,7 +17,7 @@ random_value = random(elements); //a, b, or c
 Include: `common_scripts\utility`  
 <hr>
 
-### cointoss()
+### cointoss( )
 Return a random boolean (50/50)
 ```JS
 random_value = cointoss(); //true or false
