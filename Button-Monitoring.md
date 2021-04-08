@@ -1,4 +1,4 @@
-# Reference
+# API Reference
 Useful links: 
 * https://wiki.zeroy.com/index.php?title=Call_of_Duty_4:_Scripting_Reference_-_Player
 <hr>
