@@ -22,7 +22,7 @@ Return a random boolean (50/50)
 ```JS
 random_value = cointoss(); //true or false
 ```
-Include: `common_scripts\utility.gsc`  
+Include: `common_scripts\utility`  
 <hr>
 
 ### randomVector( \<num\> )
@@ -30,7 +30,7 @@ Return a random vector centered on \<num\>
 ```JS
 direction = randomVector(1);
 ```
-Include: `common_scripts\utility.gsc`  
+Include: `common_scripts\utility`  
 <hr>
 
 ### randomVectorRange( \<num_min\>, \<num_max\> )
@@ -38,7 +38,7 @@ Return a random vector centered between \<num_min\> and \<num_max\>
 ```JS
 direction = randomVectorRange(5, 10)
 ```
-Include: `common_scripts\utility.gsc`  
+Include: `common_scripts\utility`  
 <hr>
 
 ### randomInt( \<max\> )
