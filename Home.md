@@ -12,5 +12,6 @@
 ## Tables
 * [Weapon Base Names](Weapon-Base-Names)
 * [Attachment Names](Attachment-Names)
+* [Camo Names](Camo-Names)
 * [Perk Names](Perk-Names)
 * [Equipment & Special Grenade Names](Equipment-&-Special-Grenade-Names)
