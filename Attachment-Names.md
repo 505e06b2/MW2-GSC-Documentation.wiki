@@ -1,3 +1,6 @@
+These can be used with `buildWeaponName` to create the weapon with attachments - see [Weapons & Perks](Weapons-&-Perks)
+
+* `none` - No Attachment
 * `reflex` - Red-Dot
 * `acog`
 * `eotech` - Holographic
