@@ -33,7 +33,7 @@ Add the specified weapon to the player's inventory
 ```JS
 player giveWeapon("deserteaglegold_mp");
 player giveWeapon("scar_mp", 3); //scar-h with arctic
-player giveWeapon("scar_mp", int(tableLookup("mp/camoTable.csv", 1, "red_tiger", 0)) ); //scar-h with red tiger
+player giveWeapon("m4_mp", int(tableLookup("mp/camoTable.csv", 1, "red_tiger", 0)) ); //m4a1 with red tiger
 player giveWeapon("m79_mp", 0, true); //thumper akimbo
 ```
 <hr>
