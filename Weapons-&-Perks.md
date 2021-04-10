@@ -45,7 +45,7 @@ player takeWeapon("deserteaglegold_mp");
 ``` 
 <hr>
 
-### player takeAllWeapons()
+### player takeAllWeapons( )
 Take all weapons from the player (leaving them with nothing in their hands)  
 ```JS
 player takeAllWeapons();
@@ -59,14 +59,14 @@ player switchToWeapon("deserteaglegold_mp");
 ``` 
 <hr>
 
-### player getCurrentWeapon();
+### player getCurrentWeapon( );
 Return the currently held weapon as a string
 ```JS
 weapon_name = player getCurrentWeapon();
 ``` 
 <hr>
 
-### player getWeaponsListPrimaries();
+### player getWeaponsListPrimaries( );
 Return the current, non-temporary (killstreak), weapons as an array
 ```JS
 weapons_in_inventory = player getWeaponsListPrimaries();
