@@ -51,7 +51,7 @@ random_value = randomInt(3); //possible contents: 0, 1, 2
 ### randomIntRange( \<min\>, \<max\> )
 Return a random integer between \<min\> and \<max\>-1
 ```JS
-random_value = randomInt(2, 5); //possible contents: 2, 3, 4
+random_value = randomIntRange(2, 5); //possible contents: 2, 3, 4
 ```
 <hr>
 
