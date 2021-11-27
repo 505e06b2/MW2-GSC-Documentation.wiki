@@ -4,7 +4,7 @@
 * Any references to the mod you will be creating will be called `ModName`, and any maps referenced will be called either `Rust` or, for the game file, `mp_rust`. Feel free to experiment with other maps you know / find the game file of, and make sure to name your mod something descriptive, but short. 
 
 ## [IW4x](https://iw4x.org)
-For the examples used in this documentation, they should have been tested via [IW4x](https://iw4x.org), either natively on Windows, or on Linux via [WINE](https://www.winehq.org). It will be near essential to make sure the console is enabled - you can test this by loading the game, then pressing the key below Esc (might be grave accent or tilde).
+For the examples used in this documentation, they should have been tested via [IW4x](https://xlabs.dev), either natively on Windows, or on Linux via [WINE](https://www.winehq.org). It will be near essential to make sure the console is enabled - you can test this by loading the game, then pressing the key below Esc (might be grave accent or tilde).
 
 If the console is enabled, then it can be used to reload the mod during development with `\map mp_rust`. It can also be used to check the values of cvars.
 
