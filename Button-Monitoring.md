@@ -23,7 +23,7 @@ onPlayerSpawned() {
 	}
 }
 
-_think() {
+menu_think() {
 	self endon("disconnect");
 	self endon("death");
 
